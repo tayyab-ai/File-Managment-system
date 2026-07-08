@@ -1,0 +1,18 @@
+{
+  "name": "file-management-system",
+  "version": "1.0.0",
+  "description": "A full-stack, self-hosted file management system with a modern web UI — upload, browse, rename, move, search, and download files and folders.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["file-manager", "express", "nodejs", "file-management-system"],
+  "author": "Tayyab",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0"
+  }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vault — File Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="topbar__mark">V</span>
+      <span class="topbar__name">VAULT</span>
+      <span class="topbar__tag">file management system</span>
+    </div>
+    <div class="topbar__search">
+      <input type="text" id="searchInput" placeholder="Search files and folders…" autocomplete="off">
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+    <div class="toolbar__actions">
+      <button class="btn btn--ghost" id="newFolderBtn">＋ New Folder</button>
+      <button class="btn btn--primary" id="uploadBtn">⇪ Upload</button>
+      <input type="file" id="fileInput" multiple hidden>
+    </div>
+  </div>
+
+  <main class="dropzone" id="dropzone">
+    <div class="dropzone__hint" id="dropHint">Drop files anywhere to upload</div>
+
+    <div class="empty" id="emptyState" hidden>
+      <p>This folder is empty</p>
+      <span>Upload a file or create a new folder to get started</span>
+    </div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- New folder modal -->
+  <div class="modal" id="folderModal" hidden>
+    <div class="modal__panel">
+      <h3>New Folder</h3>
+      <input type="text" id="folderNameInput" placeholder="Folder name" autocomplete="off">
+      <div class="modal__actions">
+        <button class="btn btn--ghost" id="folderCancelBtn">Cancel</button>
+        <button class="btn btn--primary" id="folderCreateBtn">Create</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rename modal -->
+  <div class="modal" id="renameModal" hidden>
+    <div class="modal__panel">
+      <h3>Rename</h3>
+      <input type="text" id="renameInput" autocomplete="off">
+      <div class="modal__actions">
+        <button class="btn btn--ghost" id="renameCancelBtn">Cancel</button>
+        <button class="btn btn--primary" id="renameConfirmBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
